@@ -107,7 +107,7 @@ pre, code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospac
 .post .pub-links a.intro { color: #fff; background: var(--primary-color); border-color: var(--primary-color); }
 .post .pub-links a.intro:hover { filter: brightness(1.08); color: #fff; }
 .post .pub-legend { padding: 0; margin: 0 0 .8rem; font-size: .8rem; }
-.post .md p > img[src^="/projects/"] { display: block; margin: 0 auto; padding: .8rem; background: #fff; border: 1px solid var(--grey-3); border-radius: .9rem; box-shadow: 0 2px 12px rgba(0, 0, 0, .05); }
+.post .md p > img[src^="/projects/"] { display: block; margin: 0 auto; padding: .8rem; background: #fff; border: 1px solid var(--grey-3); border-radius: .9rem; box-shadow: 0 2px 12px rgba(0, 0, 0, .05); box-sizing: border-box; max-width: 100%; height: auto; }
 .post .fig-cap { margin: .5rem 0 1.6rem; text-align: center; font-size: .8rem; color: var(--grey-6); }
 .post ul.points { list-style: none; margin: 0; padding: 0; }
 .post ul.points li { position: relative; margin: 0; padding: 1rem 0 1rem 6.4rem; border-top: 1px dashed var(--grey-3); line-height: 1.85; }
